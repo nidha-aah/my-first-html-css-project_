@@ -13,6 +13,7 @@ p{
     color:hsla(0, 0%, 100%, 0.75);
     margin-left: 40px;
     margin-right: 50px;
+    line-height: 1.3;
     
 }
 h1{
@@ -126,5 +127,21 @@ img{
     #btn-three{
         margin: 0px;
         margin-left: 40px;
+    }
+
+}
+    @media (min-width : 768px) {
+    #btn-one{
+        margin-top: 50px;
+    }
+}
+@media (min-width : 768px) {
+    #btn-two{
+        margin-top: 50px;
+    }
+}
+@media (min-width : 768px) {
+    #btn-three{
+        margin-top: 50px;
     }
 }
