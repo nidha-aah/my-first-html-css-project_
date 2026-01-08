@@ -1,0 +1,130 @@
+/* mobile-responsive */
+body{
+    margin : 0;
+    padding : 0;
+    display : flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 15px;
+    font-weight: 400;
+    
+}
+p{
+    color:hsla(0, 0%, 100%, 0.75);
+    margin-left: 40px;
+    margin-right: 50px;
+    
+}
+h1{
+     color:hsl(0, 0%, 95%);
+     /* margin-top: 20px; */
+     margin-left: 40px;
+     margin-right: 50px;
+}
+.btn{
+    margin-left: 40px;
+    margin-right: 50px;
+    border: none;
+    padding: 12px 28px;
+    border-radius: 999px;
+    cursor : pointer;
+}
+img{
+    margin-top: 30px;
+     margin-left: 40px;
+     margin-right: 50px;
+}
+#btn-one{
+    color: hsl(31, 77%, 52%);
+}
+#btn-one:hover{
+        background-color: hsl(31, 77%, 52%);
+        color: hsla(0, 0%, 100%, 0.75);
+        border: 2px solid white;
+}
+    
+#btn-two{
+    color: hsl(184, 100%, 22%);
+}
+#btn-two:hover{
+        background-color: hsl(184, 100%, 22%);
+        color: hsla(0, 0%, 100%, 0.75);
+        border: 2px solid white;
+}
+  
+#btn-three{
+    color:hsl(179, 100%, 13%) ;
+}
+#btn-three:hover{
+        background-color: hsl(179, 100%, 13%);
+        color: hsla(0, 0%, 100%, 0.75);
+        border: 2px solid white;
+}
+  
+.whole-box{
+    background-color: hsl(0, 0%, 95%);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 1502px;
+    width: 375px;
+}
+
+
+.box{
+    
+    flex-direction: column;
+    width: 330px;
+    height: 440px;
+    line-height: 2;
+    
+    
+}
+#box-one{
+    background-color: hsl(31, 77%, 52%);
+    
+}
+#box-two{
+    background-color: hsl(184, 100%, 22%);
+}
+#box-three{
+    background-color:  hsl(179, 100%, 13%);
+}
+
+/* tablet responsive */
+
+@media (min-width : 768px) {
+    .whole-box{
+    background-color: hsl(0, 0%, 95%);
+    display: flex;
+    flex-direction: row;
+     height: 800px;
+    width: 1204px;
+    
+}
+}
+@media (min-width : 768px ) {
+    .box{
+    
+    flex-direction: column;
+    width: 250px;
+    height: 440px;
+  line-height: 1.2;
+   
+    }  
+    
+}
+@media (min-width : 768px) {
+    #btn-two{
+        margin: 1px;
+        margin-left: 39px;
+    }
+}
+
+@media (min-width : 768px) {
+    #btn-three{
+        margin: 0px;
+        margin-left: 40px;
+    }
+}
